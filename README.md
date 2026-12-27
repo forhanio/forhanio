@@ -15,7 +15,7 @@ CUSTOMIZATION GUIDE
    will continue to work.
 
 THEME
-Background: #0D1117 | Text: #C9D1D9 | Accent: #00D9FF
+Background: #07111F | Text: #C9D1D9 | Accent: #00D9FF
 ===============================================================================
 -->
 
@@ -100,7 +100,7 @@ not render or no longer represents your current toolkit.
 ### Languages & Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,dart,html,r" alt="C, C++, Python, JavaScript, TypeScript, Dart, HTML and R" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,dart,html,r" alt="C, C++, Python, JavaScript, Dart, HTML and R" />
 </p>
 
 ### Application & Backend Development
@@ -192,10 +192,10 @@ not render or no longer represents your current toolkit.
 <div align="center">
 
 <a href="https://github.com/forhanio">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="Naimuddin Mohammad Forhan's GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=07111F&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="Naimuddin Mohammad Forhan's GitHub statistics" />
 </a>
 <a href="https://github.com/forhanio">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=forhanio&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=forhanio&layout=compact&langs_count=8&hide_border=true&bg_color=07111F&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages" />
 </a>
 
 </div>
@@ -208,7 +208,7 @@ not render or no longer represents your current toolkit.
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=forhanio&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=forhanio&hide_border=true&background=07111F&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 </div>
 
@@ -220,7 +220,7 @@ not render or no longer represents your current toolkit.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=forhanio&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=forhanio&bg_color=07111F&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -232,6 +232,9 @@ not render or no longer represents your current toolkit.
 
 <div align="center">
 
+<a href="https://forhanio.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Visit my portfolio" />
+</a>
 <a href="https://github.com/forhanio">
   <img src="https://img.shields.io/badge/GitHub-forhanio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
