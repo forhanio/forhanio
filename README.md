@@ -1,6 +1,6 @@
 <!--
 ===============================================================================
-NAIMUDDIN (@forhanio) — GitHub Profile README
+NAIMUDDIN MOHAMMAD FORHAN (@forhanio) — GitHub Profile README
 ===============================================================================
 
 CUSTOMIZATION GUIDE
@@ -23,7 +23,7 @@ Background: #0D1117 | Text: #C9D1D9 | Accent: #00D9FF
 
 <!-- ======================== HEADER / BANNER ======================== -->
 
-<img src="assets/profile-banner.svg" width="100%" alt="NAIMUDDIN — Software Developer banner" />
+<img src="assets/profile-banner.svg" width="100%" alt="NAIMUDDIN MOHAMMAD FORHAN — Software Developer banner" />
 
 <br/>
 
@@ -35,11 +35,14 @@ Background: #0D1117 | Text: #C9D1D9 | Accent: #00D9FF
   <a href="https://github.com/forhanio">
     <img src="https://img.shields.io/badge/GitHub-%40forhanio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @forhanio" />
   </a>
+  <a href="https://forhanio.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Live-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Live developer portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/nmforhan/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
   <a href="mailto:nmforhan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email NAIMUDDIN" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Naimuddin Mohammad Forhan" />
   </a>
 </p>
 
@@ -70,7 +73,7 @@ Background: #0D1117 | Text: #C9D1D9 | Accent: #00D9FF
 
 ## 👨‍💻 About Me
 
-I'm **NAIMUDDIN**, a software developer interested in understanding how software works—from low-level systems to user-facing applications.
+I'm **Naimuddin Mohammad Forhan**, a software developer from Bangladesh interested in understanding how technology works — from low-level systems to user-facing applications.
 
 My current focus areas are **systems programming, application development, and developer tools**. I enjoy working with C/C++, exploring x86-64 assembly, building applications, and improving development workflows.
 
@@ -153,15 +156,15 @@ not render or no longer represents your current toolkit.
   <tr>
     <td width="50%" valign="top">
       <h3>🧩 NASM x86-64 Language Support</h3>
-      <p>A Visual Studio Code language support extension for NASM x86-64 assembly development. **In development — public source publication is pending.**</p>
+      <p>A Visual Studio Code language-support extension for NASM x86-64 assembly, featuring language intelligence and workspace navigation.</p>
       <p><strong>Focus:</strong> NASM · x86-64 · TypeScript · Language tooling</p>
-      <a href="https://github.com/forhanio/vscode-nasm-language-support">View repository →</a>
+      <p><strong>Repository:</strong> In development — public source publication is pending.</p>
     </td>
     <td width="50%" valign="top">
       <h3>📱 MediMate App</h3>
       <p>A Flutter application project within the MediMate healthcare application ecosystem.</p>
       <p><strong>Focus:</strong> Flutter · Dart · Application development</p>
-      <a href="https://github.com/forhanio/medimate_app">View repository →</a>
+      <a href="https://github.com/forhanio/medimate-frontend">View repository →</a>
     </td>
   </tr>
   <tr>
@@ -169,7 +172,7 @@ not render or no longer represents your current toolkit.
       <h3>⚙️ MediMate Backend</h3>
       <p>Backend service for MediMate, using a Node.js/Express API, PostgreSQL and Firebase Authentication.</p>
       <p><strong>Focus:</strong> Node.js · Express.js · PostgreSQL · Firebase Authentication</p>
-      <a href="https://github.com/forhanio/medimate_backend">View repository →</a>
+      <a href="https://github.com/forhanio/medimate-backend">View repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 More on GitHub</h3>
@@ -189,7 +192,7 @@ not render or no longer represents your current toolkit.
 <div align="center">
 
 <a href="https://github.com/forhanio">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="NAIMUDDIN's GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="Naimuddin Mohammad Forhan's GitHub statistics" />
 </a>
 <a href="https://github.com/forhanio">
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=forhanio&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages" />
@@ -233,7 +236,7 @@ not render or no longer represents your current toolkit.
   <img src="https://img.shields.io/badge/GitHub-forhanio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/nmforhan/">
-  <img src="https://img.shields.io/badge/LinkedIn-NAIMUDDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:nmforhan@gmail.com">
   <img src="https://img.shields.io/badge/Email-nmforhan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
