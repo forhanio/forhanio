@@ -189,10 +189,10 @@ not render or no longer represents your current toolkit.
 <div align="center">
 
 <a href="https://github.com/forhanio">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="NAIMUDDIN's GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=forhanio&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF" alt="NAIMUDDIN's GitHub statistics" />
 </a>
 <a href="https://github.com/forhanio">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forhanio&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=forhanio&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages" />
 </a>
 
 </div>
@@ -217,7 +217,7 @@ not render or no longer represents your current toolkit.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=forhanio&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=forhanio&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
