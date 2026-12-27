@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title desc">
+  <title id="title">NAIMUDDIN — Software Developer</title>
+  <desc id="desc">A dark navy developer banner with cyan circuit lines and a software engineering title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset="0.55" stop-color="#101B2C"/>
+      <stop offset="1" stop-color="#07111C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9FF"/>
+      <stop offset="1" stop-color="#2788FF"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#5B7899" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1500" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1500" height="420" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55">
+    <path d="M930 0V68H1050V110H1190V165H1500"/>
+    <path d="M1090 0V42H1240V92H1370V132H1500"/>
+    <path d="M1000 420V345H1130V300H1280V250H1500"/>
+    <path d="M1280 420V370H1380V330H1500"/>
+    <path d="M0 330H120V290H220V245H330"/>
+  </g>
+  <g fill="#00D9FF" opacity=".9" filter="url(#glow)">
+    <circle cx="1050" cy="110" r="5"/><circle cx="1190" cy="165" r="5"/>
+    <circle cx="1240" cy="92" r="5"/><circle cx="1370" cy="132" r="5"/>
+    <circle cx="1130" cy="345" r="5"/><circle cx="1280" cy="250" r="5"/>
+    <circle cx="120" cy="330" r="5"/><circle cx="220" cy="290" r="5"/>
+  </g>
+  <g transform="translate(1050 205)" opacity=".18" fill="none" stroke="#00D9FF" stroke-width="2">
+    <rect x="0" y="0" width="250" height="130" rx="14"/>
+    <path d="M30 35H220M30 65H175M30 95H200"/>
+    <circle cx="215" cy="35" r="5" fill="#00D9FF"/>
+    <circle cx="170" cy="65" r="5" fill="#00D9FF"/>
+    <circle cx="195" cy="95" r="5" fill="#00D9FF"/>
+  </g>
+  <rect x="78" y="92" width="7" height="220" rx="3.5" fill="url(#accent)"/>
+  <text x="118" y="178" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="2">NAIMUDDIN</text>
+  <text x="121" y="230" fill="#00D9FF" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="600" letter-spacing="3">SOFTWARE DEVELOPER</text>
+  <text x="121" y="280" fill="#B8C7D9" font-family="Segoe UI, Arial, sans-serif" font-size="21">Systems Programming  •  Application Development  •  Developer Tools</text>
+  <text x="121" y="340" fill="#7F91A8" font-family="Consolas, monospace" font-size="17">Building, learning, and improving — one commit at a time.</text>
+  <path d="M118 370H520" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
+</svg>
